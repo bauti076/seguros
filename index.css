@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+     margin: 0;
+    padding: 0;
+     font-family: 'Poppins', sans-serif;
+     
+
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f5f5f5; 
+}
+
+.opciones {
+    display: flex;
+    gap: 20px; 
+}
+
+.opciones p {
+    margin: 0;
+    cursor: pointer; 
+}
+a{
+    text-decoration: none;
+    color: blue;
+     font-family: 'Poppins', sans-serif;
+}
+    
+
+#banner{
+    width: auto;
+}
+.Seguros ul{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+   
+
+}
+.Seguros li{
+     background-color: blue;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    list-style-type: none;
+}
+.Seguros h1{
+    text-align: center;
+}
+h2{
+text-align: center;
+}
+.carta img{
+    height: 150px;
+}
+.carta{
+    display: flex;
+    background-color: rgb(222, 224, 224);
+    border-radius: 20px;
+    width: 650px;
+    text-align: center;
+    align-items: center;
+}
+footer{
+    background-color: rgb(222, 224, 224);
+}

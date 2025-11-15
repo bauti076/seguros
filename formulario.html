@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="formulario.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <div class="formulario">
+            <h1>Inicia Sesion </h1>
+    <form action="script.php" method="post">
+        <label for="nombre">Nombre</label>
+        <br>
+        <input name="nombre" type="text" required>
+        <br>
+         <br>
+        <label for="apellido">Apellido</label>
+        <br>
+        <input name="apellido" type="text" required>
+        <br>
+         <br>
+        <label for="dni">dni</label>
+        <br>
+        <br>
+        <input name="dni" type="number" maxlength="8" required>
+        <br>
+        <br>
+     <label for="departamento">Departamento:</label>
+    <select id="departamento" name="departamento" required>
+        <option value="ventas">Ventas</option>
+        <option value="marketing">Marketing</option>
+        <option value="rrhh">Recursos Humanos</option>
+        <option value="sistemas">Sistemas</option>
+    </select>
+    <br>
+    <br>
+        <label for="telefono">Telefono</label>
+        <br>
+        <input name="telefono" type="text" maxlength="10" required>
+        <br>
+        <br>
+        <a href="realizada.html"><input id="enviar" type="submit"></a>
+    </form>
+    </div>
+    </center>
+    
+</body>
+</html>
